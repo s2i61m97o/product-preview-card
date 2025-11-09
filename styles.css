@@ -1,0 +1,153 @@
+:root {
+  /* COLOURS */
+  --BLACK: #1c232b;
+  --GREY: #6c7289;
+  --CREAM: #f2eae2;
+  --WHITE: #ffffff;
+  --GREEN500: #3d8168;
+  --GREEN700: #1a4032;
+
+  /* FONT SIZES */
+  --HEADER_SIZE: 32px;
+  --SUBHEADER_SIZE: 12px;
+  --PARA_SIZE: 14px;
+
+  /* FONT STYLE */
+  --HEADER_FONT: "Fraunces", serif;
+  --MAIN_FONT: "Montserrat", sans-serif;
+
+  /* SPACING */
+  --X_LG_500: 40px;
+  --LG_400: 32px;
+  --MD_300: 24px;
+  --SM_200: 16px;
+  --X_SM_100: 8px;
+  --XX_SM_50: 4px;
+}
+
+body {
+  background-color: var(--CREAM);
+  margin: auto auto;
+}
+
+.card {
+  background-color: var(--WHITE);
+  color: var(--GREY);
+  border-radius: var(--X_SM_100);
+  margin: calc(var(--X_LG_500) * 2) 12px;
+  box-sizing: border-box;
+  overflow: hidden;
+  width: fit-content;
+  max-width: 600px;
+}
+
+.desktop-image {
+  display: none;
+}
+
+.mobile-image {
+  max-width: 100%;
+  height: auto;
+}
+
+.card-text {
+  padding: var(--LG_400);
+}
+
+.title {
+  font-family: var(--HEADER_FONT);
+  font-size: var(--HEADER_SIZE);
+  font-weight: 700;
+  color: var(--BLACK);
+  padding: var(--MD_300) 0;
+  margin: 0;
+}
+
+.product-type {
+  font-family: var(--MAIN_FONT);
+  font-size: var(--SUBHEADER_SIZE);
+  letter-spacing: 5px;
+  line-height: 120%;
+  font-weight: 500;
+}
+
+.descript {
+  font-family: var(--MAIN_FONT);
+  font-size: var(--PARA_SIZE);
+  font-weight: 500;
+  line-height: 160%;
+  margin: 0;
+}
+
+.price {
+  margin: 0;
+  padding: var(--MD_300) 0;
+}
+
+.sale-price {
+  color: #3d8168;
+  font-size: var(--HEADER_SIZE);
+  font-family: var(--HEADER_FONT);
+  vertical-align: middle;
+}
+
+.origional-price {
+  font-family: var(--MAIN_FONT);
+  color: var(--GREY);
+  font-size: 13px;
+  line-height: 120%;
+  text-decoration: line-through;
+  margin: var(--SM_200);
+}
+
+.cart-btn {
+  background-color: var(--GREEN500);
+  color: var(--WHITE);
+  font-family: var(--MAIN_FONT);
+  font-size: var(--PARA_SIZE);
+  padding: var(--SM_200);
+  border-radius: var(--X_SM_100);
+  font-weight: 700;
+  width: auto;
+  line-height: 110%;
+  text-align: center;
+  margin: 0;
+}
+
+.cart-btn:hover {
+  background-color: var(--GREEN700);
+}
+
+.cart-icon {
+  margin-right: var(--X_SM_100);
+  vertical-align: middle;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+@media (min-width: 48em) {
+  .mobile-image {
+    display: none;
+  }
+
+  .card {
+    display: flex;
+    margin: 100px auto;
+  }
+
+  .desktop-image {
+    display: block;
+    width: 50%;
+    height: auto;
+  }
+
+  .card-text {
+    width: 50%;
+  }
+}
