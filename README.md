@@ -30,7 +30,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [Github Repository](https://github.com/s2i61m97o/product-preview-card)
-- Live Site URL: [Add live site URL here](https://s2i61m97o.github.io/product-preview-card/)
+- Live Site URL: [Live Site](https://s2i61m97o.github.io/product-preview-card/)
 
 ## My process
 
@@ -51,7 +51,6 @@ Working with different image sizes for different displays, using `display: hidde
 Contine learning responsive design, working on mobile first workflow.
 
 ## Author
-
 
 - Frontend Mentor - [@s2i61m97o](https://www.frontendmentor.io/profile/s2i61m97o)
 
